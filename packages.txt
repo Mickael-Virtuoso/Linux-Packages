@@ -1,0 +1,96 @@
+easy effects
+pulse effects
+flatseal
+prism launcher
+adb
+anydesk
+apt-transport-https
+bat
+bridge-utils
+btop
+htop
+clang
+cloudflared
+code
+code insiders
+containerd.io
+copyq
+cpufrequentils
+cpulimit
+dconfig-editor
+discord
+discord-ptb
+discord-canary
+dnsmasq
+obsidian
+docker-buildx-plugin
+docker-ce
+docker-ce-cli
+docker-compose-plugin
+eza
+f3
+fail2ban
+fastboot
+fastfetch
+fbset
+ffmpeg
+fzf
+mission-center
+git
+git-delta
+glmark2-x11
+intel-gpu-tools
+chrome
+warehouse
+linuxtoys
+flatsweep
+micro
+mullvad-vpn
+nginx
+lld
+pipx
+postgresql
+postgresql-client
+postgresql-contrib
+privoxy
+qbitorrent
+qemu-system
+qemu-system-x86
+qemu-utils
+ente
+qpwgraph
+redis-server
+redis-tools
+ripgrep
+scrcpy
+scrub
+socat
+speedtest
+withoutbg
+tmux
+tor
+tealdeer
+terminator
+tree
+vlc
+vlc-plugin-fluidsynth
+waydroid
+weston
+zeal
+zram-tools
+zsh
+xclip
+winboat
+localsend
+parallels
+ten forward
+mini text
+file shredder
+limo
+paper clip
+apostrophe
+workbench
+dev toolbox
+escambo
+turtle
+sly
